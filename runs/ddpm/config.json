@@ -1,0 +1,14 @@
+{
+  "cache": "cache/histo_64.pt",
+  "out": "runs/ddpm",
+  "steps": 25000,
+  "batch_size": 128,
+  "lr": 0.0002,
+  "warmup": 5000,
+  "ema": 0.9999,
+  "ch": 128,
+  "dropout": 0.1,
+  "T": 1000,
+  "sample_every": 5000,
+  "seed": 0
+}

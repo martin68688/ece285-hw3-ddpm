@@ -1,0 +1,7 @@
+torch
+torchvision
+pytorch-ignite
+scipy
+matplotlib
+pillow
+numpy

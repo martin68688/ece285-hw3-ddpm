@@ -1,0 +1,26 @@
+images=5179 size=64 params=35.75M
+step   1000 | loss 0.1843 | 279s
+step   2000 | loss 0.0424 | 557s
+step   3000 | loss 0.0372 | 835s
+step   4000 | loss 0.0351 | 1113s
+step   5000 | loss 0.0341 | 1392s
+step   6000 | loss 0.0335 | 1724s
+step   7000 | loss 0.0327 | 2002s
+step   8000 | loss 0.0324 | 2280s
+step   9000 | loss 0.0325 | 2558s
+step  10000 | loss 0.0326 | 2836s
+step  11000 | loss 0.0326 | 3169s
+step  12000 | loss 0.0319 | 3447s
+step  13000 | loss 0.0321 | 3725s
+step  14000 | loss 0.0317 | 4003s
+step  15000 | loss 0.0317 | 4282s
+step  16000 | loss 0.0319 | 4613s
+step  17000 | loss 0.0315 | 4892s
+step  18000 | loss 0.0315 | 5170s
+step  19000 | loss 0.0312 | 5448s
+step  20000 | loss 0.0318 | 5726s
+step  21000 | loss 0.0313 | 6058s
+step  22000 | loss 0.0315 | 6336s
+step  23000 | loss 0.0314 | 6615s
+step  24000 | loss 0.0313 | 6893s
+step  25000 | loss 0.0310 | 7171s
