@@ -20,7 +20,7 @@ python data.py --root data/Histopathology --out cache/histo_64.pt
 python train.py --cache cache/histo_64.pt --out runs/ddpm --steps 25000
 python evaluate.py --run runs/ddpm --weights model
 python evaluate.py --run runs/ddpm --weights ema
-python make_figures.py --run runs/ddpm --out figures
+python make_figures.py --run runs/ddpm --cache cache/histo_64.pt --out figures
 ```
 
 The reported run used one A100 (40 GB): about 2 hours of training and 35 minutes per evaluation.
